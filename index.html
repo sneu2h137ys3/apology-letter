@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#e91e63">
+  <title>My Apology</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      padding: 24px 16px;
+      color: #3f3440;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(circle at top left, rgba(233, 30, 99, 0.12), transparent 35%),
+        linear-gradient(135deg, #fff1f6 0%, #fffafc 52%, #f5edff 100%);
+    }
+
+    .letter {
+      width: min(620px, 100%);
+      padding: clamp(28px, 7vw, 52px);
+      border: 1px solid rgba(233, 30, 99, 0.12);
+      border-radius: 24px;
+      background: rgba(255, 255, 255, 0.94);
+      box-shadow: 0 18px 50px rgba(111, 55, 82, 0.14);
+      text-align: center;
+    }
+
+    .heart {
+      margin-bottom: 10px;
+      color: #e91e63;
+      font-size: 2.5rem;
+    }
+
+    h1 {
+      margin: 0 0 24px;
+      color: #d81b60;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2rem, 8vw, 3.25rem);
+      line-height: 1.08;
+    }
+
+    .message {
+      max-width: 520px;
+      margin: 0 auto;
+      font-size: clamp(1rem, 3.8vw, 1.125rem);
+      line-height: 1.8;
+    }
+
+    .message p {
+      margin: 0 0 18px;
+    }
+
+    .closing {
+      margin-top: 28px;
+      color: #d81b60;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.25rem;
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+  <main class="letter" aria-labelledby="title">
+    <div class="heart" aria-hidden="true">❤️</div>
+    <h1 id="title">I’m Sorry</h1>
+    <div class="message">
+      <p>My dearest, I am truly sorry for hurting you.</p>
+      <p>I know my actions or words caused pain, and that was never what I wanted. You mean more to me than I can always put into words.</p>
+      <p>I hope you can see how deeply regretful I am. I promise to listen, learn, grow, and give you the care and respect you deserve.</p>
+      <p>Thank you for giving me the chance to say this. I hope we can find our way forward with honesty, patience, and kindness.</p>
+    </div>
+    <div class="closing">With all my heart</div>
+  </main>
+</body>
+</html>
